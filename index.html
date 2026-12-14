@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora de Ponderado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <div class="header">
+    <div class="eyebrow"><span class="dot"></span>Promedio ponderado</div>
+    <h1>Calculadora de ponderado</h1>
+    <p class="sub">Agrega tus cursos con su nota final y sus créditos. El cálculo se actualiza al instante: <strong>ponderado = Σ(nota × créditos) / Σ(créditos)</strong>.</p>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head">
+      <span>Créditos</span>
+      <span>Nota</span>
+      <span></span>
+    </div>
+    <div id="courseList"></div>
+    <div class="panel-foot">
+      <button class="add-btn" id="addBtn" type="button">
+        <span style="font-size:17px;">+</span> Agregar curso
+      </button>
+      <span class="bulk-hint" id="countHint">0 cursos</span>
+    </div>
+  </div>
+
+  <div class="result">
+    <div class="result-stats">
+      <div>
+        <div class="stat-label">Créditos totales</div>
+        <div class="stat-value" id="totalCredits">0</div>
+      </div>
+      <div>
+        <div class="stat-label">Cursos</div>
+        <div class="stat-value" id="totalCourses">0</div>
+      </div>
+    </div>
+    <div class="main-stat">
+        <div class="stat-label">Ponderado</div>
+        <div class="stat-value" id="weightedAvg">0.00</div>
+    </div>
+  </div>
+  <div class="status-msg" id="statusMsg"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
